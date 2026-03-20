@@ -6,6 +6,7 @@
 - **[SESSION_LOG.md](SESSION_LOG.md)**: Live recording of every session, decision, and command.
 - **[CONFLUENCE_MOMENTUM_ENGINE.md](CONFLUENCE_MOMENTUM_ENGINE.md)**: The unified algorithmic directive (v1.0).
 - **[MEMORIES.md](MEMORIES.md)**: Persistent internal states and user mandates.
+- **[LESSONS_LEARNED.md](LESSONS_LEARNED.md)**: Core mandates, what we have learned, and traps to avoid.
 
 ## 2. Active Protocol
 **Current State:** STATE 1 — AGGRESSIVE ACCUMULATION
